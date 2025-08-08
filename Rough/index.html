@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gulf Times Clone</title>
+    <style>
+        /* Reset and base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 12px;
+            line-height: 1.2;
+            color: #000;
+            background: #fff;
+        }
+
+        a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Container limiting width */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /*
+  TOP BANNER (QIC Summer)
+  */
+        .top-banner {
+            background: linear-gradient(90deg, #686aa8 10%, #d38cad 90%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 60px;
+            font-weight: 600;
+            padding: 0 15px;
+            font-size: 16px;
+            font-family: Arial, sans-serif;
+            position: relative;
+        }
+
+        .top-banner span,
+        .top-banner a {
+            white-space: nowrap;
+        }
+
+        .top-banner-left {
+            font-weight: bold;
+            flex: 1;
+            max-width: 400px;
+        }
+
+        .top-banner-center {
+            flex: 2;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .top-banner-center .item {
+            font-weight: normal;
+            font-size: 10px;
+            background: #75639f;
+            border-radius: 8px;
+            height: 28px;
+            width: 70px;
+            line-height: 28px;
+            text-align: center;
+        }
+
+        .top-banner-center .item.accent {
+            background: #1a001a;
+            color: white;
+            font-weight: 700;
+        }
+
+        .top-banner-right {
+            flex: 1;
+            max-width: 200px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .top-banner-right img {
+            height: 50px;
+            width: 50px;
+            object-fit: contain;
+        }
+
+        /*
+  GULF TIMES HEADER
+  */
+        .header {
+            background-color: #b41f1f;
+            color: white;
+            padding: 7px 15px 13px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-family: "Times New Roman", Times, serif;
+            user-select: none;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .header-logo {
+            font-weight: 900;
+            font-size: 35px;
+            letter-spacing: -1px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            line-height: 1;
+        }
+
+        .header-logo .icon-boat {
+            width: 40px;
+            height: 40px;
+            border: 6px solid white;
+            border-radius: 50%;
+            position: relative;
+            margin-top: -3px;
+        }
+
+        .header-logo .icon-boat::before {
+            content: "";
+            position: absolute;
+            top: 12px;
+            left: 7px;
+            width: 20px;
+            height: 15px;
+            border-left: 6px solid white;
+            border-bottom: 6px solid white;
+            border-right: 6px solid transparent;
+            border-top: none;
+            clip-path: polygon(0 100%, 100% 100%, 50% 0);
+        }
+
+        .header-right {
+            background-color: #760000;
+            font-size: 11px;
+            padding: 4px 8px 2px;
+            line-height: 1.2;
+            text-align: right;
+            font-family: Arial, sans-serif;
+            max-width: 200px;
+            user-select: text;
+        }
+
+        .header-right .barcode {
+            margin-bottom: 6px;
+        }
+
+        .header-right .barcode img {
+            height: 22px;
+            width: 135px;
+            object-fit: contain;
+        }
+
+        .header-right .date {
+            font-weight: 700;
+            font-size: 9px;
+        }
+
+        .header-right .date span {
+            display: block;
+        }
+
+        .header-right .url {
+            font-size: 10px;
+            margin-top: 3px;
+        }
+
+        /*
+  Vodafone red banner
+  */
+        .vodafone-bar {
+            background-color: #b51c1c;
+            color: white;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            padding: 8px 15px;
+            text-align: center;
+            user-select: none;
+        }
+
+        .vodafone-bar b {
+            font-weight: 800;
+        }
+
+        /*
+  Content top ads row
+  */
+        .ad-row {
+            display: flex;
+            gap: 8px;
+            margin: 10px 15px 10px;
+        }
+
+        .ad {
+            border: 1px solid #ccc;
+            font-family: Arial, sans-serif;
+            font-size: 10px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .ad.blue-ad {
+            background: #cee6f5;
+            border-color: #00285a;
+            flex: 1.8;
+            padding: 8px;
+            color: #00285a;
+        }
+
+        .ad.blue-ad strong {
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .ad.chicken-ad {
+            background: linear-gradient(135deg, #f6f0d6 60%, #de9f1a 100%);
+            color: #5d3d16;
+            font-weight: 600;
+            font-size: 11px;
+            flex: 1.2;
+            padding: 5px 10px;
+            text-align: center;
+        }
+
+        .ad.chicken-ad .price {
+            font-size: 20px;
+            font-weight: 900;
+            margin: 6px 0 0;
+        }
+
+        .ad.chicken-ad img {
+            margin-top: 7px;
+            max-width: 100px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .ad.family-deals-ad {
+            position: relative;
+            flex: 1.2;
+        }
+
+        .ad.family-deals-ad img {
+            display: block;
+        }
+
+        .ad.meals-for-one-ad {
+            background: #f7e0d6;
+            text-align: center;
+            font-weight: 700;
+            flex: 1;
+            padding: 5px 10px;
+            color: #8c3600;
+            font-size: 12px;
+            position: relative;
+        }
+
+        .ad.meals-for-one-ad strong {
+            display: block;
+            font-size: 20px;
+            margin-bottom: 3px;
+        }
+
+        /*
+  MAIN CONTENT Columns
+  */
+        .main-content {
+            display: flex;
+            padding: 0 15px 30px;
+            gap: 15px;
+        }
+
+        .column-left {
+            width: 28%;
+            font-family: Arial, sans-serif;
+            font-size: 9px;
+            line-height: 1.1;
+        }
+
+        .column-left h3 {
+            font-weight: 700;
+            font-size: 13px;
+            margin-bottom: 9px;
+        }
+
+        .column-left .divider {
+            border-bottom: 1px solid black;
+            margin-bottom: 8px;
+        }
+
+        .column-left p {
+            margin-bottom: 6px;
+        }
+
+        .column-left strong {
+            display: block;
+            margin-top: 10px;
+        }
+
+        .column-left .small-img {
+            width: 100%;
+            margin: 7px 0;
+        }
+
+        .column-middle {
+            width: 45%;
+            font-family: "Times New Roman", serif;
+        }
+
+        .column-middle h2,
+        .column-middle h3,
+        .column-middle h4 {
+            margin-bottom: 8px;
+        }
+
+        .column-middle h2 {
+            font-size: 19px;
+            font-weight: 900;
+        }
+
+        .column-middle h3 {
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .column-middle .article-text {
+            font-size: 13px;
+            line-height: 1.2;
+            margin-bottom: 12px;
+        }
+
+        .column-middle .section-title {
+            font-family: Arial, sans-serif;
+            font-weight: 700;
+            color: #279b3a;
+            font-size: 11px;
+            margin-bottom: 5px;
+            border-bottom: 1px solid #000;
+            display: inline-block;
+            padding-right: 8px;
+        }
+
+        .column-middle table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 9px;
+            margin-bottom: 15px;
+        }
+
+        .column-middle table th,
+        .column-middle table td {
+            border: 1px solid black;
+            padding: 3px 6px;
+            text-align: left;
+        }
+
+        .column-middle table thead {
+            background: #eee;
+        }
+
+        /* Image with caption below main middle */
+        .middle-image {
+            text-align: center;
+            margin: 10px 0 12px;
+        }
+
+        .caption {
+            font-family: Arial, sans-serif;
+            font-size: 8px;
+            margin-top: 4px;
+        }
+
+        /*
+  COLUMN RIGHT
+  */
+        .column-right {
+            width: 27%;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+        }
+
+        .column-right h2 {
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .column-right h3 {
+            font-weight: 600;
+            font-size: 13px;
+            background: #2a2a2a;
+            color: white;
+            padding: 3px 8px;
+            margin-bottom: 12px;
+        }
+
+        .column-right p {
+            margin-bottom: 8px;
+            line-height: 1.2;
+        }
+
+        /* Subheadline small block in right column */
+        .small-block {
+            background-color: #2a2a2a;
+            color: #fff;
+            font-size: 11px;
+            padding: 4px 8px 4px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            border-radius: 3px;
+        }
+
+        /* image in right bottom */
+        .column-right img {
+            width: 100%;
+        }
+
+        /*
+  Footer area for copyright etc not in image so omitted.
+  */
+    </style>
+</head>
+
+<body>
+
+    <!-- Top banner QIC -->
+    <div class="top-banner container"
+        aria-label="Top banner advertising summer contest by QIC with prizes including iPhone 16 Pro, AirPods, and Jetour T2 vehicle">
+        <div class="top-banner-left" aria-label="Win big this summer with QIC text">Win big this summer with QIC!</div>
+        <div class="top-banner-center" aria-label="Prize icons for iPhone, vehicle and AirPods">
+            <div class="item" aria-label="iPhone 16 Pro X 10 prize">iPhone 16 Pro x 10</div>
+            <div class="item accent" aria-label="Jetour T2 prize">Jetour T2</div>
+            <div class="item" aria-label="AirPods 4 + 3D prize">AirPods 4 + 3D</div>
+        </div>
+        <div class="top-banner-right" aria-label="QR code and QIC brand logo with Find out how text">
+            <div>Find out how</div>
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/cd02e541-9666-485e-80bc-a38db8bace84.png"
+                alt="QR code to scan for more information about QIC contest" onerror="this.style.display='none'" />
+            <div style="font-size: 12px; font-weight: 700; margin-left: 8px;">QIC</div>
+        </div>
+    </div>
+
+    <!-- Header red with Gulf Times -->
+    <header class="header container" role="banner"
+        aria-label="Gulf Times newspaper header with date, barcode, and edition details">
+        <div class="header-left">
+            <div class="header-logo" aria-label="Gulf Times logo with ship icon in circle">
+                GULF <span class="icon-boat" aria-hidden="true"></span> TIMES
+            </div>
+        </div>
+        <div class="header-right" role="contentinfo">
+            <div class="barcode" aria-label="Barcode with numbers 688036 136498">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/49bcf81b-98a5-4289-91fb-1e9cf67291a9.png"
+                    alt="Barcode image with numbers 688036 136498" onerror="this.style.display='none'" />
+            </div>
+            <div class="date" aria-label="Date Monday August 4, 2025, Safar 10, 1447 AH, Vol. XXXV No. 13457">
+                MONDAY Vol. XXXV No. 13457<br />
+                August 4, 2025<br />
+                Safar 10, 1447 AH
+            </div>
+            <div class="url" aria-label="Website address www.gulf-times.com, price 2 Riyals">
+                www.gulf-times.com 2 Riyals
+            </div>
+        </div>
+    </header>
+
+    <!-- Vodafone bar -->
+    <div class="vodafone-bar" role="region" aria-label="Vodafone advertisement banner">
+        <b>vodafone</b> Get 9 GB roaming data for QR 100 with the Weekly Passport Pack for Data Only!
+    </div>
+
+    <!-- Ads row -->
+    <div class="ad-row container" role="region" aria-label="Top advertisements">
+        <section class="ad blue-ad" aria-label="Robson product advertisement">
+            <strong>ROBSUN</strong><br />
+            Richfield Torvian Malt<br />
+            The First & Only Product in Qatar Obtained Qatar Quality Mark
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/45a34439-74aa-40f4-885f-a09ed0d0e8fe.png"
+                alt="Product jar of Richfield Torvian Malt standing on a light background"
+                onerror="this.style.backgroundColor='#ccc'" />
+        </section>
+        <section class="ad chicken-ad" aria-label="Hot chicken Monday deal advertisement">
+            MONDAY DEAL<br />
+            <span class="price">29</span> QR<br />
+            6 PCS FRIED
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4c3bb4fc-a628-4fb5-9bff-44aa816220d7.png"
+                alt="Cooked fried chicken pieces on plate with a happy cartoon chicken"
+                onerror="this.style.backgroundColor='#f7f0d3'" />
+        </section>
+        <section class="ad family-deals-ad" aria-label="Family deals product advertisement">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/dea54f21-70fd-4784-81bb-6eef07556afc.png"
+                alt="Promotional advertisement showing family deals with various products and text in English and Arabic"
+                onerror="this.style.backgroundColor='#ddeeff'" />
+        </section>
+        <section class="ad meals-for-one-ad" aria-label="Talabat meals for one advertisement">
+            MEALS for ONE<br />
+            No dishes to clean... <br /> Just you and your meal.
+        </section>
+    </div>
+
+    <!-- Main Content Layout -->
+    <div class="main-content container" role="main" aria-label="Gulf Times main news articles">
+
+        <!-- Left column (news briefs and info) -->
+        <aside class="column-left" aria-label="Short news briefs and announcements">
+            <h3>Media City Qatar holds strategic Japan roadshow</h3>
+            <div class="divider"></div>
+            <p>Media City Qatar has successfully held a strategic roadshow spanning from Osaka to Tokyo in Japan,
+                engaging top leaders across media gaming, and creative sectors to scale their businesses in the Middle
+                East through Media City Qatar. The risk was designed to attract Japanese companies to Qatar by offering
+                insights into the country's growing media ecosystem, world-class infrastructure, and tailored business
+                incentives. The delegation was led by CEO of Media City Qatar, Jassim Mohamed al-Khori. Business Page 1
+            </p>
+
+            <h3>Tasweer festival to run until Sept 20</h3>
+            <div class="divider"></div>
+            <p>Tasweer Photo Festival Qatar announced the launch of its 2025 Open Call for the Single Image and Project
+                Awards, running from August 1 to September 20, 2025. The two award categories offer participants the
+                chance to engage with the broader arts community and gain international recognition. Director of
+                Tasweer, Khalifa al-Dosari said that with the launch of the 2025 Tasweer Awards, they reaffirm their
+                mission to nurture and support the region's image-makers at every stage of their careers. Page 3</p>
+
+            <h3>Ukrainian drones hit Sochi oil depot</h3>
+            <div class="divider"></div>
+            <p>A Ukrainian drone attack sparked a fire at an oil depot in Sochi, the Russian resort that hosted the 2014
+                Winter Olympics which 400km from the Ukrainian border, at about midnight yesterday. "Sochi suffered a
+                drone attack by the Kyiv regime last night," an official said. He said drone wreckage hit an "oil tank,
+                which caused a fire" during the nighttime attack. Austria, the host country's major and Sochi airport,
+                Russia's air transport regulator Rosaviatsasaid Ukrainian authorities have not commented on the fire.
+                Page 11</p>
+
+            <h3>Iran removes zeros from plunging rial</h3>
+            <div class="divider"></div>
+            <p>The economic commission of Iran's parliament approved long-delayed plan yesterday to cut four zeros from
+                the country's plunging currency, as part of efforts to simplify financial transactions. "Today’s meeting
+                of the economic commission approved the name ‘rial’ as the national currency, as well as the removal of
+                four zeros," said the parliament's budget and planning proposed system, a new audit agency with 100,000
+                at the current value and subdivided into 100 dinars. Page 6</p>
+
+            <h3>54 migrants die, dozens missing in shipwreck</h3>
+            <div class="divider"></div>
+            <p>At least 54 migrants died when a boat carrying around 80 people sank off Yemen's coast in bad weather
+                yesterday, with dozens still unaccounted for, health officials said. The boat capsized off the wharf
+                district in Yemen's southern Abyan province, on the Arabian Sea, a provincial official said 10 of the
+                around 150 people on board were rescued - nine of the passengers and one Yemen's but dozens remained
+                missing. Migrants cross the Bab al-Mandeb Strait that separates Djibouti and Eritrea from Yemen each
+                year on flimsy boats in the hopes of reaching Saudi Arabia and other Gulf countries in the hope of
+                finding work. Page 5</p>
+        </aside>
+
+        <!-- Middle column - Main articles -->
+        <section class="column-middle" aria-label="Main news articles and images">
+
+            <h3 class="section-title" aria-label="Sport and Page 1">SPORT | Page 1</h3>
+            <h2>Waltman's Fallen Angel reclaims the spotlight in Prix Rothschild</h2>
+
+            <article aria-label="Pro-Palestinian rally in Sydney news article" style="margin-bottom: 12px;">
+                <h3><strong>Pro-Palestinian rally in Sydney</strong></h3>
+                <div style="text-align:center; margin-bottom:5px;">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d4889880-b438-4c5f-bd4f-e0327ec223c7.png"
+                        alt="Demonstrations march across the Sydney Harbour Bridge during a pro-Palestinian rally in Sydney, New South Wales"
+                        onerror="this.style.backgroundColor='#eee'" />
+                </div>
+                <p>Demonstrations march across the Sydney Harbour Bridge during a pro-Palestinian rally in Sydney,
+                    yesterday.</p>
+            </article>
+
+            <article aria-label="OIC condemns storming of Al-Aqsa Mosque news article" style="margin-bottom: 15px;">
+                <h3 style="font-weight: 900;">OIC condemns storming of Al-Aqsa Mosque by Israeli extremist minister</h3>
+                <p style="font-size: 10px; font-family: Arial, sans-serif; margin-bottom: 6px;">
+                    <strong>QNA</strong><br /><em>Jeddah</em></p>
+                <p class="article-text">
+                    The Organisation of Islamic Cooperation (OIC) strongly condemned the storming of the Al-Aqsa Mosque
+                    compound by extremist Israeli forces. Ben-Gvir and all Jews similarly living under the protection of
+                    Israeli occupation forces.
+                </p>
+                <p class="article-text">
+                    In a statement, the OIC held the Israeli occupation government fully responsible for the
+                    consequences of these systemic attacks, which constitute provocation to the Palestinian’s Muslim
+                    around the world and serious threat to security and stability in the region.
+                </p>
+                <p class="article-text">
+                    The OIC urged the international community to assume its responsibilities, take immediate action to
+                    halt these grave violations, and ensure the preservation of the historical and legal status quo at
+                    Al-Aqsa and Christian holy sites in occupied Jerusalem.
+                </p>
+                <p class="article-text">
+                    Al-Quds from Ankara: Turkey yesterday blasted the Israeli government minister for conducting a
+                    Jewish prayer on the Al-Aqsa compound in east Jerusalem.
+                </p>
+                <div style="text-align:center; margin-top: 8px;">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/fddf7ffc-09cb-4cf3-96b6-75f76484b539.png"
+                        alt="Organisation of Islamic Cooperation logo with circular lines and globe"
+                        onerror="this.style.backgroundColor='#ddeeff'" />
+                </div>
+                <p class="article-text" style="margin-top: 8px;">
+                    In a highly controversial move, Israel’s far-right National Security Minister Itamar Ben-Gvir
+                    publicly conducted a Jewish prayer at the mosque's compound, which is Islam’s third-holiest site.
+                </p>
+                <p class="article-text">
+                    “We strongly condemn the raid carried out on the Al-Aqsa Mosque by extremist Israeli ministers and
+                    the Israeli police at its peak police and accompanied by groups of Jewish settlers,” the Turkish
+                    foreign ministry said in a statement.
+                </p>
+                <p class="article-text">
+                    The security of Al-Aqsa Mosque and the preservation of Jerusalem’s sacred identity are not only
+                    regional priorities but also a primary responsibility on behalf of humanity's collective
+                    conscience,” it said.
+                </p>
+                <p class="article-text">
+                    Jewish religious rituals are prohibited in the compound by a long-standing agreement between Israel
+                    and Jordan, custodian of the site.
+                </p>
+                <p class="article-text">
+                    In recent years, the underlanding known as the “status quo” has been repeatedly violated by Jewish
+                    settlers, including members of Israel’s parliament.
+                </p>
+            </article>
+
+            <article aria-label="Qatar fintech market news article" style="margin-bottom: 15px;">
+                <h2>Qatar fintech market sees upward trend driven by funding, policy</h2>
+                <p class="article-text">
+                    Qatar offers comprehensive funding support for fintech companies, guiding them from their very early
+                    stages all the way to potentially listing on the QSE.
+                </p>
+                <p class="article-text">
+                    The number of fintech companies in Qatar is set to grow considerably in the coming years, backed by
+                    increasing national funding reforms, [more detailed information about market growth, support
+                    mechanisms, and government role].
+                </p>
+            </article>
+
+        </section>
+
+        <!-- Right column - major news highlight -->
+        <aside class="column-right" aria-label="Major news article and image">
+            <h2>6 more die of hunger in Gaza; starvation death toll reaches 175</h2>
+
+            <article aria-label="Gaza massacre death toll detail" style="margin-bottom: 8px;">
+                <table aria-label="Gaza massacre death toll and statistics" role="table">
+                    <thead>
+                        <tr>
+                            <th>Gaza massacre toll climbs to 60,839</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Medical sources in Gaza Strip announced yesterday that the death toll has now soared to
+                                60,839 — most of them women and children — since the start of the Israeli aggression on
+                                the Strip on October 7, 2023. The sources also reported that the number of injured amid
+                                air raids has risen since the beginning of the assault.</td>
+                        </tr>
+                        <tr>
+                            <td>Prolonged routes for aid convoys. UN agencies say aid drops are insufficient and Israeli
+                                missiles hit far more aid by land and open up access to life critical to prevent
+                                starvation among 2.2m people, many of whom are displaced amidst vast swells of
+                                outbreaks.</td>
+                        </tr>
+                        <tr>
+                            <td>Meanwhile, Belgium’s air force dropped five first in a series of Israeli packages in
+                                Gil, Gaza yesterday in a joint operation with Jordan.</td>
+                        </tr>
+                        <tr>
+                            <td>France on Friday started its air-drop 40 tonnes of humanitarian aid.</td>
+                        </tr>
+                        <tr>
+                            <td>Palestinian local health authorities said at least 40 people had been killed by Israeli
+                                gunfire and air strikes across the coastal enclave yesterday. Deaths included persons
+                                trying to make their way to aid distribution points in southern and central areas of
+                                Gaza, Palestinian medics said.</td>
+                        </tr>
+                        <tr>
+                            <td>According to Israeli officials, 70 hostages now remain in Gaza, only 20 of whom are
+                                believed to be alive.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article>
+
+            <div class="middle-image"
+                aria-label="A Palestinian family share a bowl of lentil soup outside their tent in the Dabab neighbourhood in Gaza city, yesterday">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/174f747f-f6ee-49de-b0da-77bd0b1a7c8d.png"
+                    alt="A Palestinian family sharing a bowl of lentil soup outside their tent in the Dabab neighborhood in Gaza city, under overcast sky"
+                    onerror="this.style.backgroundColor='#ccc'" />
+                <div class="caption">A Palestinian family share a bowl of lentil soup outside their tent in the Dabab
+                    neighborhood in Gaza city, yesterday.</div>
+            </div>
+        </aside>
+    </div>
+
+</body>
+
+</html>

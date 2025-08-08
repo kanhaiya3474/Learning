@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exersice 6 - Kanhaiaya Gupta</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Segoe UI;
+            width: 100%;
+            overflow-x: hidden;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .logo img {
+            height: 60px;
+            width: 180px;
+        }
+
+        .item ul {
+            display: flex;
+            gap: 30px;
+            font-family: Segoe UI;
+        }
+
+        .item ul li {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .content {
+            justify-content: center;
+            text-align: center;
+            margin: 90px 0px 22px 0px;
+            font-size: 48px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .content span {
+            font-weight: 650;
+        }
+
+        .content2 {
+            font-size: 24px;
+            text-align: center;
+            margin: auto;
+            width: 63vw;
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .content2 button,
+        .content2 a.button-link {
+            padding: 18px;
+            margin: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+            background-color: deepskyblue;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .ue {
+            display: flex;
+            justify-content: center;
+            width: 65vw;
+            padding: 10px;
+            align-items: center;
+        }
+
+        .ue img {
+            height: 60px;
+            margin: 0px 20px;
+        }
+
+        .ue span {
+            font-size: 20px;
+            padding: 0px 10px;
+        }
+
+        .grid {
+            display: grid;
+            width: 60vw;
+            margin: auto;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 25px;
+        }
+
+        .box {
+            background-color: #f9f9f9;
+            height: 20vh;
+            width: 15vw;
+            display: block;
+            text-align: center;
+            font-size: 30px;
+            font-weight: 500;
+            padding: 15px;
+        }
+
+        .box button {
+            margin: 40px 20px;
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: none;
+            background-color: #3ab817c2;
+            color: whitesmoke;
+            font-weight: 600;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        @media screen and (max-width:1100px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE-Logo-1.webp" alt="">
+            </div>
+            <div class="item">
+                <ul>
+                    <li><span>Products </span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15"
+                            height="15" color="#000000" fill="none">
+                            <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg> </li>
+                    <li><span>Pricing </span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15"
+                            height="15" color="#000000" fill="none">
+                            <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg> </li>
+                    <li><span>Resources </span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15"
+                            height="15" color="#000000" fill="none">
+                            <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg> </li>
+                    <li><span>About us </span> <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="15"
+                            height="15" color="#000000" fill="none">
+                            <path d="M18 9.00005C18 9.00005 13.5811 15 12 15C10.4188 15 6 9 6 9" stroke="currentColor"
+                                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg> </li>
+                    <li><span>Security and compliance</span> </li>
+                    <li><img src="https://www.ultraedit.com/wp-content/themes/Divi_Child/img/Lang.png" alt=""></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main class="main">
+        <div class="content">
+            <p>Download <span>UltraEdit</span> For Windows</p><br>
+            <img src="Reviews.png" alt="Review icon">
+        </div><br>
+        <div class="content2">
+            <p>Download and try UltraEdit before you buy it! This download includes the full Windows version of the
+                text editor.</p>
+            <a href="icon_white.png" class="button-link">DOWNLOAD MAC OR LINUX VERSION</a>
+        </div>
+        <div class="ue">
+            <img src="icon_white.png" alt="icon">
+            <span> Download UltraEdit </span>
+            <p>v2024.0(released 04/19/2024) | Hotfix</p>
+        </div>
+        <div class="grid">
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+            <div class="box">
+                <span>English</span>
+                <button>Download 64-bit </button>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

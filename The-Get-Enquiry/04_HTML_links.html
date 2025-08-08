@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Links</title>
+    <style>
+        .main {
+            text-align: center;
+            border: 3px solid blue;
+            width: 50%;
+            padding: 20px;
+            margin: auto;
+        }
+
+        .blank {
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .self {
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .top {
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .parent {
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .image {
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        img {
+            height: 70px;
+            border-radius: 20%;
+        }
+
+        .mail {
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="main">
+        <h1>HTML Links With Target attribute</h1>
+        <div class="blank">
+            <p>If target="_blank", the link will open in a new browser window or tab.</p>
+            <a href="https://www.google.com/" target="_blank">Visit Google!</a>
+
+        </div>
+        <div class="self">
+            <p>If target="_self", the link will open in same browser window or tab.</p>
+            <a href="https://www.google.com/" target="_self">Visit Google!</a>
+        </div>
+        <div class="top">
+            <p>If target="_top", the link will open in the full body of the window.</p>
+            <a href="https://www.google.com/" target="_top">Visit Google!</a>
+        </div>
+        <div class="parent">
+            <p>If target="_parent", the link will open in the parent frame.</p>
+            <a href="https://www.google.com/" target="_parent">Visit Google!</a>
+        </div>
+        <h1>HTML Links with image</h1>
+        <div class="image">
+            <p>To use an image as a link</p>
+            <a href="https://www.google.com/" target="_blank">
+                <img src="images/smileyy.jpg" alt="smile image">
+            </a>
+        </div>
+        <h1>Link to an Email Address</h1>
+        <div class="mail">
+            <a href="mailto:kanhaiyakg3474@gmail.com">Send Mail To Kanhaiya</a>
+        </div>
+    </div>
+</body>
+
+</html>

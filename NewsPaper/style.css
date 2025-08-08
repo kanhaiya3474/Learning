@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+
+}
+body{
+     background: #cccccc;
+}
+.main {
+    width: 1280px;
+    margin: 0 auto;
+    
+}
+
+div {
+    text-align: justify;
+    text-justify: inter-word;
+    /* margin: 5px; */
+    padding: 2px;
+}
+.head{
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+.head h1 {
+    margin-top: 0px;
+    font-size: 200px;
+    color: #372eee;
+    text-align: center;
+    margin-top: 20px;
+    font-family: "Mozilla Headline", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "wdth"100
+}
+
+.head h1 span {
+    color: #f00;
+}
+
+.head .p1 {
+    text-align: center;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+}
+
+.head hr {
+    height: 10px;
+    background: #fc0000;
+    border: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.heading2 h2 {
+    text-align: left;
+    font-size: 30px;
+    color: #000;
+    font-family: "Mozilla Headline", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-variation-settings:
+        "wdth"100
+}
+
+.sec1 {
+    display: flex;
+    
+
+}
+
+.sec1-left .img1 img {
+    width: 270px;
+}
+
+.sec1-middle {
+    width: 50%;
+}
+
+.sec1-middle .mid-para {
+    width: auto;
+    display: flex
+}
+
+.mid-para1, .mid-para2, .mid-para3 {
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    color: #000;
+
+}
+
+.mid-para3 h3 {
+    color: #21c7dd;
+    font-size: 60px;
+}
+
+.sec1-right {}
+
+.sec1-right .img2 img {
+    width: 300px;
+    height: 200px;
+    margin: 0px 5px 0px 20px;
+}
+
+hr {
+    height: 1.5px;
+    background: #000000;
+    border: none;
+    margin: 0px;
+    padding: 0px;
+}
+
+.sec2 {}
+
+.sec2 .left {
+    width: 60%;
+    float: left;
+    border-right: 1px solid #000;
+}
+
+.sec2 .left h1 {
+    font-size: 60px;
+    color: #000;
+    font-family: "Mozilla Headline", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 800;
+    font-style: normal;
+    font-variation-settings:
+        "wdth"100
+}
+
+.sec2 .left .para1 {
+    font-size: 20px;
+    color: #000;
+    font-family: "Mozilla Headline", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+        "wdth"100
+}
+
+.sec2 .left .left-bottom .left-bottom1 {
+    width: 35%;
+    /* display: flex; */
+    justify-content: space-between;
+    float: left;
+}
+
+.left-bottom1 img {
+    width: 250px;
+    height: 200px;
+}
+
+.sec2 .left .left-bottom .left-bottom2 {
+    width: 65%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+}
+
+.left-bottom2 img {
+    width: 455px;
+}
+
+.left-last {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-last1 {
+    width: 30%;
+}
+
+.left-last1 h2 {
+    color: #21c7dd;
+    font-size: 60px;
+}
+
+.left-last1 p {
+    font-size: 20px;
+    color: #000;
+}
+
+.left-last2 {
+    width: 70%;
+}
+
+.left-last2 h2 {
+    color: #ffffff;
+    font-size: 20px;
+    background: #d71212;
+    margin: 20px;
+}
+
+
+.sec2 .right {
+    width: 40%;
+    float: right;
+}
+
+.right .right-top img {
+    width: 100%;
+    height: 200px;
+}
+
+.right .right-top h3 {
+    font-size: 22px;
+    color: #000;
+}
+
+.right .right-top p {
+    font-size: 18px;
+    color: #000;
+}
+
+.right-top1 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.right-top1 .a {
+    width: 50%;
+    float: left;
+    font-size: 16px;
+}
+
+.right-top1 .a p {
+    font-size: 16px;
+}
+
+.right-top1 .b {
+    width: 50%;
+    font-size: 16px;
+    ;
+}
+
+.right-top1 .b p {
+    font-size: 16px;
+}
+
+.right-bottom {
+    width: 100%;
+    /* display: flex; */
+    justify-content: space-between;
+    margin: 10px;
+}
+
+.right-bottom h3 {
+    font-size: 23px;
+    color: #000;
+}
+
+.right-bottom1 {
+    width: 100%;
+}
+
+.right-bottom1 .a {
+    width: 50%;
+    float: left;
+}
+
+.right-bottom1 .a p {
+    font-size: 20px;
+    color: #000;
+}
+
+.right-bottom1 .a img {
+    width: 100%;
+    height: 180px;
+}
+
+.right-bottom1 .b {
+    width: 50%;
+    float: right;
+}
+
+.right-bottom1 .b .c {
+    float: left;
+}
+
+.right-bottom1 .b .c h3 {
+    color: #21c7dd;
+    font-size: 80px;
+}

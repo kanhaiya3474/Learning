@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+
+.main {
+    width: 1280px;
+    justify-items: center;
+
+}
+
+.frame {
+    position: relative;
+    margin-top: 10px;
+    margin-left: 10px;
+    align-items: center;
+}
+
+/* Specify positions for each image */
+.image1 img {
+    position: absolute;
+    top: 1px;
+    left: 0;
+}
+
+.image2 img {
+    position: absolute;
+    top: 1px;
+    left: 226px;
+}
+
+.image3 img {
+    position: absolute;
+    top: 5px;
+    left: 226px;
+}
+
+.image4 img {
+    position: absolute;
+    top: 5px;
+    left: 486px;
+}
+
+.image5 img {
+    position: absolute;
+    top: 79px;
+    left: 226px;
+}
+
+.image6 img {
+    position: absolute;
+    top: 79px;
+    left: 228px;
+}
+
+.image7 img {
+    position: absolute;
+    top: 246px;
+    left: 228px;
+}
+
+.image8 img {
+    position: absolute;
+    top: 246px;
+    left: 430px;
+}
+
+.image9 img {
+    position: absolute;
+    top: 253px;
+    left: 0px;
+}
+
+.image10 img {
+    position: absolute;
+    top: 370px;
+    left: 486px;
+}
+
+.image11 img {
+    position: absolute;
+    top: 400px;
+    left: 0px;
+}
+
+.image12 img {
+    position: absolute;
+    top: 400px;
+    left: 230px;
+}
+
+.image13 img {
+    position: absolute;
+    top: 442px;
+    left: 430px;
+}
+
+.image14 img {
+    position: absolute;
+    top: 442px;
+    left: 678px;
+}
+
+.image15 img {
+    position: absolute;
+    top: 446px;
+    left: 230px;
+}
+
+.image16 img {
+    position: absolute;
+    top: 512px;
+    left: 230px;
+}
+
+.image17 img {
+    position: absolute;
+    top: 512px;
+    left: 232px;
+}
+
+.image18 img {
+    position: absolute;
+    top: 600px;
+    left: 430px;
+}
+
+.image19 img {
+    position: absolute;
+    top: 636px;
+    left: 0px;
+}
+
+.image20 img {
+    position: absolute;
+    top: 768px;
+    left: 232px;
+}
+
+.image21 img {
+    position: absolute;
+    top: 768px;
+    left: 428px;
+}
+
+.image22 img {
+    position: absolute;
+    top: 1036px;
+    left: 232px;
+}

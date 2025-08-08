@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.main {
+    width: 1380px;
+    margin: 0 auto;
+    background-color: #f0f0f0;
+}
+
+.head {
+    width: 100%;
+    height: 200px;
+    background-color: #dc2d2d;
+    color: white;
+    text-align: center;
+    line-height: 200px;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+.head h1 {
+    font-size: 120px;
+    font-weight: bold;
+    margin-left: 30px;
+}
+
+.head2 {
+    width: 100%;
+    height: 100px;
+    background-color: #dc2d2d;
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+.head2 h3 {
+    font-size: 50px;
+    font-weight: bold;
+    margin-top: 20px;
+    display: flex;
+    float: left;
+    margin: 20px;
+}
+
+.head2 .a, .b, .c {
+    border: #8f1919 5px solid;
+    border-radius: 20px;
+    background-color: #f0f0f0;
+    width: 50px;
+    height: 65px;
+    display: flex;
+    float: left;
+    margin: 15px;
+    background: url(images/b1.jpg);
+    background-size: cover;
+}
+
+.head2 p {
+    font-size: 20px;
+    font-weight: bold;
+    float: left;
+    width: 500px;
+    line-height: normal;
+    margin: 25px;
+}
+
+.head2 img {
+    width: 100px;
+    height: 80px;
+    border-radius: 10%;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.head3 {
+    display: inline-flex;
+}
+
+.head3 .c1 {
+    width: 222px;
+    height: 165px;
+    background-color: #dd6868;
+    /* margin: 0px; */
+    border-radius: 10px;
+    margin:5px 10px;
+    padding: 10px;
+    background: url(images/main.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.head3 .a1, .b1, .d1, .e1 {
+    padding: 5px;
+    margin: 5px 10px;
+}
+
+.contant {
+    width: 100%;
+    display: flex;
+
+}
+
+.contant h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 10px;
+    text-align: center;
+}
+
+.contant h3 {
+    font-size: 25px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.contant p {
+    font-size: 15px;
+    font-weight: normal;
+    margin: 5px;
+    text-align: justify;
+
+}
+
+.left {
+    width: 20%;
+    float: left;
+    padding: 5px;
+    border-right: 1px dotted black;
+}
+
+.mid-right {
+    width: 80%;
+    float: right;
+    padding: 5px;
+
+    height: fit-content;
+}
+
+.mid {
+    width: 49%;
+    float: left;
+    padding: 5px;
+}
+
+.right {
+    width: 48%;
+    float: right;
+    padding: 5px;
+}
+
+.mid img {
+    width: 100%;
+}
+
+.mid hr {
+    width: 95%;
+    margin: auto;
+    height: 10px;
+    border: none;
+    margin-top: 20px;
+    background-color: #c2c280;
+}
+
+.mid-bottom .l1 {
+    width: 45%;
+    float: left;
+    padding: 5px;
+    margin: 5px 5px;
+}
+
+.mid-bottom .r1 {
+    width: 45%;
+    float: right;
+    padding: 5px;
+    margin: 5px 5px;
+}
+
+.mid-bottom .l1 .hr1 {
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+.mid-bottom .l1 .t span {
+    float: left;
+    font-size: 50px;
+    ;
+}
+
+.right {
+    border-left: 1px dotted black;
+}
+
+.right hr {
+    width: 95%;
+    margin: auto;
+    height: 10px;
+    border: none;
+    margin-top: 20px;
+    background-color: #c2c280;
+}
+
+#right-heading {
+    font-size: 50px;
+    font-weight: bolder;
+    text-align: justify;
+}
+
+.right-bottom {
+    width: 100%;
+
+    padding: 5px;
+}
+
+.right-bottom img {
+    width: 98%;
+    height: 330px;
+}
+
+.right-bottom .l2 {
+    width: 45%;
+    float: left;
+    padding: 5px;
+    margin: 5px;
+}
+
+.right-bottom .l2 .hr1 {
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+.right-bottom .l2 .s span {
+    float: left;
+    font-size: 50px;
+    ;
+}
+
+.right-bottom .r2 {
+    width: 45%;
+    float: right;
+    padding: 5px;
+    margin: 5px;
+}
+
+.right-bottom .r2 .top1 {
+    width: 100%;
+    height: 70px;
+    border: 1px solid black;
+    background-color: #000000;
+    color: white;
+    padding: 5px;
+}
+
+.right-bottom .r2 .top2 {
+    width: 100%;
+    height: 160px;
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.hg3 {
+    width: 95%;
+    margin: auto;
+    height: 10px;
+    border: none;
+    margin-top: 20px;
+    background-color: #c2c280;
+}
+
+.bot {
+    position: relative;
+}
+
+.bot .bot-head {
+    font-size: 35px;
+    margin-left: 35px;
+}
+
+.line {
+
+    height: 541px;
+    column-count: 5;
+    padding: 5px;
+    overflow: auto;
+
+}
+
+.bot-heading {
+    width: 385px;
+    height: 150px;
+    background-color: #f0f0f0;
+    position: absolute !important;
+    left: 209px;
+    bottom: 393px;
+    color: rgb(36, 176, 246);
+}
